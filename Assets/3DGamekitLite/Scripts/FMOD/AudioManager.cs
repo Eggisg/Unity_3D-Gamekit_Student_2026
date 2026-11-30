@@ -9,7 +9,6 @@ public struct MyStruct
     public EventReference eventReference;
     public GameObject gameObject;
     public StudioEventEmitter studioEventEmitter;
-    public int eventNumber;
 }
 
 public class AudioManager : MonoBehaviour
@@ -23,7 +22,7 @@ public class AudioManager : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        eventInstance = RuntimeManager.CreateInstance(myStructArray[myStruct.eventNumber].eventReference);
+        eventInstance = RuntimeManager.CreateInstance(myStructArray[].eventReference);
         eventInstance.start();
     }
 
